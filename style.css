@@ -1754,3 +1754,42 @@ input, textarea, select, button {
     }
 }
 
+/* --- Floating Chilli Background Particles --- */
+.chilli-particles-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.floating-chilli {
+    position: absolute;
+    bottom: -50px;
+    opacity: 0;
+    pointer-events: none;
+    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45));
+    animation: float-particle linear infinite;
+    will-change: transform, opacity;
+}
+
+@keyframes float-particle {
+    0% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: var(--particle-opacity);
+    }
+    90% {
+        opacity: var(--particle-opacity);
+    }
+    100% {
+        transform: translateY(-115vh) translateX(var(--drift-x)) rotate(var(--spin-deg));
+        opacity: 0;
+    }
+}
+

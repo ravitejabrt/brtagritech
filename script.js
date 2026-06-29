@@ -649,5 +649,61 @@ document.addEventListener('DOMContentLoaded', () => {
             });
     };
     loadVisitorCounter();
+
+    // Floating Background Chilli Particles Animation
+    const createChilliParticles = () => {
+        const container = document.createElement('div');
+        container.className = 'chilli-particles-container';
+        document.body.appendChild(container);
+
+        const maxParticles = 12;
+        const chilliSvg = `
+            <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="particleChilliGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ff2b2b"/>
+                        <stop offset="100%" stop-color="#800000"/>
+                    </linearGradient>
+                </defs>
+                <!-- Green curved stem -->
+                <path d="M50 25 C47 13, 61 7, 63 2" fill="none" stroke="#27ae60" stroke-width="5" stroke-linecap="round"/>
+                <!-- Curved red chilli pod body -->
+                <path d="M50 25 C45 35, 42 55, 52 75 C57 85, 51 92, 49 95 C45 92, 38 83, 35 68 C30 48, 36 30, 50 25" fill="url(#particleChilliGrad)"/>
+                <!-- Shine gloss highlight -->
+                <path d="M47 30 C39 37, 36 53, 42 68" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+            </svg>
+        `;
+
+        for (let i = 0; i < maxParticles; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'floating-chilli';
+            particle.innerHTML = chilliSvg;
+
+            // Random width between 14px and 38px
+            const size = 14 + Math.random() * 24;
+            particle.style.width = `${size}px`;
+            particle.style.height = `${size}px`;
+
+            // Random horizontal landing offset (0 - 100vw)
+            particle.style.left = `${Math.random() * 95}vw`;
+
+            // Random animation speed variables for parallax effect
+            const duration = 14 + Math.random() * 16; // 14s to 30s
+            const delay = Math.random() * -30; // Negative delay to start immediately
+            const driftX = -120 + Math.random() * 240; // Horizontal drift deviation
+            const spin = 180 + Math.random() * 360; // Spin degrees
+            const opacity = 0.12 + Math.random() * 0.18; // Opacity (0.12 to 0.30)
+
+            particle.style.setProperty('--particle-opacity', opacity);
+            particle.style.setProperty('--drift-x', `${driftX}px`);
+            particle.style.setProperty('--spin-deg', `${spin}deg`);
+            
+            particle.style.animationDuration = `${duration}s`;
+            particle.style.animationDelay = `${delay}s`;
+
+            container.appendChild(particle);
+        }
+    };
+    createChilliParticles();
 });
 
