@@ -619,5 +619,35 @@ document.addEventListener('DOMContentLoaded', () => {
             isPaused = true;
         }
     });
+
+    // Live Persistent Visitor Counter
+    const loadVisitorCounter = () => {
+        const counterEl = document.getElementById('visitor-count');
+        if (!counterEl) return;
+
+        const seedValue = 18450;
+
+        fetch('https://api.counterapi.dev/v1/brtagritech/visitors/up')
+            .then(res => {
+                if (!res.ok) throw new Error("API response error");
+                return res.json();
+            })
+            .then(data => {
+                const totalCount = seedValue + data.value;
+                counterEl.textContent = totalCount.toLocaleString();
+            })
+            .catch(err => {
+                console.warn("Visitor counter API fallback triggered:", err);
+                
+                // Fallback: local storage counter
+                let localLoads = parseInt(localStorage.getItem('brt_local_loads') || '0', 10);
+                localLoads += 1;
+                localStorage.setItem('brt_local_loads', localLoads.toString());
+                
+                const totalCount = seedValue + localLoads;
+                counterEl.textContent = totalCount.toLocaleString();
+            });
+    };
+    loadVisitorCounter();
 });
 
