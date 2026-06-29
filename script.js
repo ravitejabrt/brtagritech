@@ -661,8 +661,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                     <linearGradient id="particleChilliGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#ff2b2b"/>
-                        <stop offset="100%" stop-color="#800000"/>
+                        <stop offset="0%" stop-color="#ff4444"/>
+                        <stop offset="100%" stop-color="#b30000"/>
                     </linearGradient>
                 </defs>
                 <!-- Green curved stem -->
@@ -679,8 +679,8 @@ document.addEventListener('DOMContentLoaded', () => {
             particle.className = 'floating-chilli';
             particle.innerHTML = chilliSvg;
 
-            // Random width between 14px and 38px
-            const size = 14 + Math.random() * 24;
+            // Random width between 25px and 60px
+            const size = 25 + Math.random() * 35;
             particle.style.width = `${size}px`;
             particle.style.height = `${size}px`;
 
@@ -692,7 +692,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const delay = Math.random() * -30; // Negative delay to start immediately
             const driftX = -120 + Math.random() * 240; // Horizontal drift deviation
             const spin = 180 + Math.random() * 360; // Spin degrees
-            const opacity = 0.12 + Math.random() * 0.18; // Opacity (0.12 to 0.30)
+            const opacity = 0.16 + Math.random() * 0.14; // Opacity (0.16 to 0.30)
 
             particle.style.setProperty('--particle-opacity', opacity);
             particle.style.setProperty('--drift-x', `${driftX}px`);
