@@ -251,9 +251,9 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             elementId: 'products',
-            text: "Let's explore our products! We supply four main grades: Stemless, where the stem is manually removed; Stemcut, mechanically trimmed; Fatki, our budget-friendly grade for oil extraction; and Farmer Packing, raw bulk bags straight from the fields.",
+            text: "Let's explore our products! We specialize in the high-heat S17 Teja variety, supplying four main grades: Stemless, where the stem is manually removed; Stemcut, mechanically trimmed; Fatki, our budget-friendly grade for oil extraction; and Farmer Packing, raw bulk bags straight from the fields.",
             expression: 'mascot-point',
-            voiceText: "Let's explore our products! We supply four main grades: Stemless, where the stem is manually removed; Stemcut, mechanically trimmed; Fatki, our budget-friendly grade for oil extraction; and Farmer Packing, raw bulk bags straight from the fields."
+            voiceText: "Let's explore our products! We specialize in the high-heat S-seventeen Teja variety, supplying four main grades: Stemless, where the stem is manually removed; Stemcut, mechanically trimmed; Fatki, our budget-friendly grade for oil extraction; and Farmer Packing, raw bulk bags straight from the fields."
         },
         {
             elementId: 'specs',
@@ -263,9 +263,9 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             elementId: 'process',
-            text: "This is how we guarantee purity. We source direct from Guntur farms, sun-dry on hygienic concrete beds, hand-sort to remove discolored pods, and pack them in fresh jute or vacuum packs.",
+            text: "This is how we guarantee purity. We source S17 Teja direct from Guntur farms, sun-dry on hygienic concrete beds, hand-sort to remove discolored pods, and pack them in fresh jute or vacuum packs.",
             expression: 'mascot-think',
-            voiceText: "This is how we guarantee purity. We source direct from Guntur farms, sun-dry on hygienic concrete beds, hand-sort to remove discolored pods, and pack them in fresh jute or vacuum packs."
+            voiceText: "This is how we guarantee purity. We source S-seventeen Teja direct from Guntur farms, sun-dry on hygienic concrete beds, hand-sort to remove discolored pods, and pack them in fresh jute or vacuum packs."
         },
         {
             elementId: 'contact',
