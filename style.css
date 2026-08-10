@@ -867,7 +867,8 @@ input, textarea, select, button {
     background: var(--card-bg);
     border: 1px solid var(--border-color);
     border-radius: 8px;
-    overflow: hidden;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
     backdrop-filter: blur(10px);
 }
 
