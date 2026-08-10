@@ -272,6 +272,30 @@ input, textarea, select, button {
     gap: 2rem;
 }
 
+.lang-selector-wrapper {
+    margin-right: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.lang-select {
+    background-color: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    font-family: var(--ff-body);
+    font-size: 0.85rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+    outline: none;
+    cursor: pointer;
+    transition: var(--transition-quick);
+}
+
+.lang-select:hover, .lang-select:focus {
+    border-color: var(--accent-red-bright);
+    box-shadow: 0 0 8px var(--accent-red-glow);
+}
+
 .nav-link {
     font-family: var(--ff-heading);
     font-weight: 500;
@@ -1420,6 +1444,11 @@ input, textarea, select, button {
         box-shadow: 0 10px 20px rgba(0,0,0,0.5);
     }
     
+    .lang-selector-wrapper {
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+    }
+    
     .nav-links.active {
         left: 0;
     }
@@ -1512,284 +1541,191 @@ input, textarea, select, button {
     }
 }
 
-/* --- Interactive Mascot Tour Styling --- */
-.mascot-tour-widget {
-    position: fixed;
-    bottom: 2rem;
-    right: 2rem;
-    z-index: 9999;
-    width: auto;
+/* --- Testimonials Section --- */
+.testimonials-section {
+    padding: 8rem 0;
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Orange client badge styling like in the attachment */
+.badge-orange {
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+    color: #fff;
+    padding: 0.15rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.85em;
+    font-weight: 700;
+    display: inline-block;
+    box-shadow: 0 4px 12px rgba(234, 88, 12, 0.3);
+    margin-left: 0.3rem;
+    vertical-align: middle;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+    margin-top: 4rem;
+}
+
+.testimonial-card {
+    background: rgba(25, 7, 7, 0.4);
+    border: 1px solid rgba(224, 8, 8, 0.12);
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
-    gap: 0.8rem;
-    font-family: var(--ff-body);
-}
-
-.mascot-speech-bubble {
-    display: none;
-}
-
-.speech-arrow {
-    position: absolute;
-    bottom: -8px;
-    right: 90px; /* Center arrow above the 160px wide mascot (aligned to right, with margins) */
-    width: 14px;
-    height: 14px;
-    background-color: var(--bg-tertiary);
-    border-right: 1px solid var(--border-color);
-    border-bottom: 1px solid var(--border-color);
-    transform: rotate(45deg);
-}
-
-.mascot-wrapper {
-    width: 150px;
-    height: 150px;
-    overflow: visible;
-    border: none;
-    box-shadow: none;
-    cursor: pointer;
-    background-color: transparent;
-    transition: var(--transition-smooth);
-    margin-right: 12px; /* Slight offset to center with speech arrow */
-}
-
-.mascot-wrapper:hover {
-    transform: scale(1.04);
-}
-
-.mascot-avatar {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.mascot-controls {
-    display: flex;
-    gap: 0.4rem;
-    width: 100%;
-    justify-content: flex-end;
-    align-items: center;
-}
-
-.mascot-btn {
-    padding: 0.4rem 0.8rem;
-    font-size: 0.75rem;
-    font-weight: 600;
-    border-radius: 4px;
-    cursor: pointer;
-    background-color: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    color: var(--text-secondary);
-    transition: var(--transition-quick);
-    font-family: var(--ff-heading);
-}
-
-.mascot-btn:hover {
-    background-color: rgba(255, 255, 255, 0.12);
-    color: var(--text-primary);
-}
-
-.mascot-btn-primary {
-    background-color: var(--accent-red);
-    border-color: var(--accent-red);
-    color: #fff;
-    box-shadow: 0 3px 10px var(--accent-red-glow);
-}
-
-.mascot-btn-primary:hover {
-    background-color: var(--accent-red-bright);
-    border-color: var(--accent-red-bright);
-    box-shadow: 0 4px 12px rgba(255, 51, 51, 0.35);
-}
-
-.mascot-audio-toggle {
-    background-color: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    color: var(--text-secondary);
-    width: 28px;
-    height: 28px;
-    border-radius: 4px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: var(--transition-quick);
-    padding: 5px;
-}
-
-.mascot-audio-toggle:hover, .mascot-audio-toggle.active {
-    background-color: var(--accent-red-bright);
-    color: #fff;
-    border-color: var(--accent-red-bright);
-}
-
-.audio-icon {
-    width: 100%;
-    height: 100%;
-}
-
-/* Tour Active Highlight Overlay */
-.tour-highlight {
-    outline: 4px solid var(--accent-red-bright);
-    outline-offset: -4px;
-    box-shadow: 0 0 50px rgba(255, 51, 51, 0.35) !important;
-    transition: all 0.5s ease-in-out;
-}
-
-/* Mascot Human Expressions & Movements Animations */
-.animate-float {
-    animation: mascotFloat 4s ease-in-out infinite;
-}
-
-/* 1. Waving Expression (Welcoming greeting) */
-.mascot-wave {
-    animation: mascotWave 1.2s ease-in-out infinite;
-}
-
-/* 2. Nodding Expression (Agreement/Explaining parameters) */
-.mascot-nod {
-    animation: mascotNod 0.8s ease-in-out 2;
-}
-
-/* 3. Shaking Expression (Disagree/Spicy Heat alert) */
-.mascot-shake {
-    animation: mascotShake 0.4s ease-in-out 2;
-}
-
-/* 4. Shrugging / Thinking Expression (Slight tilt & raise) */
-.mascot-think {
-    animation: mascotThink 1.8s ease-in-out infinite alternate;
-}
-
-/* 5. Pointing / Guiding Expression (Move towards content leftwards) */
-.mascot-point {
-    animation: mascotPoint 1s ease-in-out infinite alternate;
-}
-
-/* 6. Active Talking Expression (Fast tilts and scale wiggles) */
-.mascot-talk {
-    animation: mascotTalk 0.3s ease-in-out infinite;
-}
-
-@keyframes mascotFloat {
-    0% { transform: translateY(0); }
-    50% { transform: translateY(-8px); }
-    100% { transform: translateY(0); }
-}
-
-@keyframes mascotWave {
-    0%, 100% { transform: rotate(0) translateY(0); }
-    25% { transform: rotate(-8deg) scale(1.02); }
-    75% { transform: rotate(8deg) scale(1.02); }
-}
-
-@keyframes mascotNod {
-    0%, 100% { transform: translateY(0) scaleY(1); }
-    50% { transform: translateY(6px) scaleY(0.92); }
-}
-
-@keyframes mascotShake {
-    0%, 100% { transform: translateX(0); }
-    25% { transform: translateX(-8px) rotate(-4deg); }
-    75% { transform: translateX(8px) rotate(4deg); }
-}
-
-@keyframes mascotThink {
-    0% { transform: rotate(0) scale(1); }
-    100% { transform: rotate(-5deg) translateY(-4px) scale(0.97); }
-}
-
-@keyframes mascotPoint {
-    0% { transform: translateX(0) scale(1); }
-    100% { transform: translateX(-15px) scale(1.04); }
-}
-
-@keyframes mascotTalk {
-    0%, 100% { transform: rotate(0) scale(1); }
-    25% { transform: rotate(-3deg) scaleY(1.02); }
-    75% { transform: rotate(3deg) scaleY(0.98); }
-}
-
-/* Mobile Responsiveness for Mascot */
-@media (max-width: 768px) {
-    .mascot-tour-widget {
-        bottom: 1.5rem;
-        right: 1.5rem;
-        width: 300px;
-    }
-    
-    .mascot-wrapper {
-        width: 120px;
-        height: 120px;
-        margin-right: 8px;
-    }
-    
-    .speech-arrow {
-        right: 70px;
-    }
-}
-
-@media (max-width: 480px) {
-    .mascot-tour-widget {
-        bottom: 1rem;
-        right: 1rem;
-        width: 260px;
-    }
-    
-    .mascot-speech-bubble {
-        padding: 0.8rem;
-        font-size: 0.85rem;
-    }
-    
-    .mascot-wrapper {
-        width: 100px;
-        height: 100px;
-        margin-right: 6px;
-    }
-    
-    .speech-arrow {
-        right: 60px;
-    }
-}
-
-/* --- Floating Chilli Background Particles --- */
-.chilli-particles-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 1;
+    justify-content: space-between;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    position: relative;
     overflow: hidden;
 }
 
-.floating-chilli {
+/* Add a dynamic color bar top border like in some premium designs */
+.testimonial-card::before {
+    content: '';
     position: absolute;
-    bottom: -50px;
-    opacity: 0;
-    pointer-events: none;
-    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45));
-    animation: float-particle linear infinite;
-    will-change: transform, opacity;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, var(--accent-red), transparent);
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
 }
 
-@keyframes float-particle {
-    0% {
-        transform: translateY(0) translateX(0) rotate(0deg);
-        opacity: 0;
+/* Slight offset on hover for premium interactive feel */
+.testimonial-card:hover {
+    background: rgba(40, 10, 10, 0.6);
+    border-color: rgba(224, 8, 8, 0.4);
+    box-shadow: 0 15px 35px rgba(224, 8, 8, 0.15);
+    transform: translateY(-8px);
+}
+
+.testimonial-card:hover::before {
+    opacity: 1;
+}
+
+/* Specific tilts like in the attachment to create a playful premium stack */
+.testimonial-card:nth-child(1) {
+    transform: rotate(-1deg);
+}
+.testimonial-card:nth-child(3) {
+    transform: rotate(1deg);
+}
+.testimonial-card:nth-child(4) {
+    transform: rotate(0.5deg);
+}
+.testimonial-card:nth-child(6) {
+    transform: rotate(-0.5deg);
+}
+
+.testimonial-card:nth-child(1):hover,
+.testimonial-card:nth-child(3):hover,
+.testimonial-card:nth-child(4):hover,
+.testimonial-card:nth-child(6):hover {
+    transform: translateY(-8px) rotate(0deg);
+}
+
+.testimonial-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.client-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo-symbol {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.logo-brand-name {
+    font-family: var(--ff-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+/* Testimonial distinct brand colors for each card to mimic the attachment styling */
+.testimonial-card:nth-child(1) .client-logo { color: #10b981; } /* AmeriSpice */
+.testimonial-card:nth-child(2) .client-logo { color: #a855f7; } /* EuroFoods */
+.testimonial-card:nth-child(3) .client-logo { color: #3b82f6; } /* Gulf Spice */
+.testimonial-card:nth-child(4) .client-logo { color: #06b6d4; } /* EastAsia */
+.testimonial-card:nth-child(5) .client-logo { color: #f97316; } /* IndoGrind */
+.testimonial-card:nth-child(6) .client-logo { color: #eab308; } /* LatAm */
+
+.client-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: rgba(255, 255, 255, 0.04);
+    padding: 0.3rem 0.6rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.rating-num {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.rating-star {
+    color: #10b981; /* Emerald green star like in the attachment */
+    font-size: 0.9rem;
+}
+
+.testimonial-text {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    flex-grow: 1;
+    font-style: italic;
+}
+
+.client-info {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.client-name {
+    font-family: var(--ff-heading);
+    color: var(--text-primary);
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.client-role {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* Testimonial responsiveness */
+@media (max-width: 1024px) {
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
     }
-    10% {
-        opacity: var(--particle-opacity);
-    }
-    90% {
-        opacity: var(--particle-opacity);
-    }
-    100% {
-        transform: translateY(-115vh) translateX(var(--drift-x)) rotate(var(--spin-deg));
-        opacity: 0;
+    .testimonial-card {
+        transform: none !important;
     }
 }
 
+@media (max-width: 768px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}

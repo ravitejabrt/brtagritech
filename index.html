@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BRT Agri Tech | Premium Dry Red Chillies</title>
+    <title>BRT Agro | Premium Dry Red Chillies</title>
     <meta name="description" content="Leading global exporter of premium dry red chillies. Supplying high-quality Stemless, Stemcut, Fatki, and Farmer Packing grades directly from the finest chilli belts.">
     <!-- Google Fonts: Outfit and Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,16 +18,26 @@
     <header class="main-header" id="main-header">
         <div class="container header-container">
             <a href="#home" class="logo logo-container">
-                <img src="assets/logo.png" alt="BRT Agri Tech Logo" class="header-logo-img">
-                <span class="logo-text">BRT Agri Tech</span>
+                <img src="assets/logo.png" alt="BRT Agro Logo" class="header-logo-img">
+                <span class="logo-text">BRT Agro</span>
             </a>
             <nav class="nav-links" id="nav-menu">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About Us</a>
-                <a href="#products" class="nav-link">Our Grades</a>
-                <a href="#specs" class="nav-link">Specifications</a>
-                <a href="#process" class="nav-link">Process</a>
-                <a href="#contact" class="btn btn-outline nav-btn">Inquire Now</a>
+                <div class="lang-selector-wrapper">
+                    <select id="lang-select" class="lang-select" aria-label="Select Language">
+                        <option value="en" selected>English</option>
+                        <option value="hi">हिन्दी</option>
+                        <option value="ta">தமிழ்</option>
+                        <option value="ar">العربية</option>
+                        <option value="zh">中文</option>
+                    </select>
+                </div>
+                <a href="#home" class="nav-link active" data-translate="nav_home">Home</a>
+                <a href="#about" class="nav-link" data-translate="nav_about">About Us</a>
+                <a href="#products" class="nav-link" data-translate="nav_grades">Our Grades</a>
+                <a href="#specs" class="nav-link" data-translate="nav_specs">Specifications</a>
+                <a href="#process" class="nav-link" data-translate="nav_process">Process</a>
+                <a href="#clients" class="nav-link" data-translate="nav_clients">Client</a>
+                <a href="#contact" class="btn btn-outline nav-btn" data-translate="nav_inquire">Inquire Now</a>
             </nav>
             <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
                 <span class="bar"></span>
@@ -42,12 +52,12 @@
         <div class="hero-bg-overlay"></div>
         <div class="container hero-container">
             <div class="hero-content">
-                <span class="badge">Premium Export Quality</span>
-                <h1 class="hero-title">The Purest Red Gold:<br><span class="highlight">Dry Red Chillies</span></h1>
-                <p class="hero-subtitle">Sourced directly from the finest chilli farming belts. We supply meticulously graded Stemless, Stemcut, Fatki, and Farmer Packing chillies for global food processors, spice blenders, and oil extractors.</p>
+                <span class="badge" data-translate="hero_tag">Premium Export Quality</span>
+                <h1 class="hero-title" data-translate="hero_title">The Purest Red Gold:<br><span class="highlight">Dry Red Chillies</span></h1>
+                <p class="hero-subtitle" data-translate="hero_subtitle">Sourced directly from the finest chilli farming belts. We supply meticulously graded Stemless, Stemcut, Fatki, and Farmer Packing chillies for global food processors, spice blenders, and oil extractors.</p>
                 <div class="hero-actions">
-                    <a href="#products" class="btn btn-primary">Explore Our Grades</a>
-                    <a href="#contact" class="btn btn-secondary">Request Quote</a>
+                    <a href="#products" class="btn btn-primary" data-translate="hero_explore">Explore Our Grades</a>
+                    <a href="#contact" class="btn btn-secondary" data-translate="hero_quote">Request Quote</a>
                 </div>
                 
                 <!-- Horizontal Stat Cards inside Hero Content Column -->
@@ -90,7 +100,7 @@
             <div class="about-grid">
                 <div class="about-info">
                     <h3>Uncompromising Quality, Handpicked Perfection</h3>
-                    <p>At BRT Agri Tech, we understand that dry red chilli is not just a spice, but a critical ingredient that defines flavor, heat, and visual appeal in international cuisine. Based in the heart of the world's most productive red chilli growing belt, we ensure our global partners receive consistent pungency, vibrant color, and zero contamination.</p>
+                    <p>At BRT Agro, we understand that dry red chilli is not just a spice, but a critical ingredient that defines flavor, heat, and visual appeal in international cuisine. Based in the heart of the world's most productive red chilli growing belt, we ensure our global partners receive consistent pungency, vibrant color, and zero contamination.</p>
                     <p>From custom moisture levels to strict aflatoxin and pesticide residue checks, our state-of-the-art sorting and grading facility processes thousands of tons annually to satisfy the most demanding food safety regulations globally (FDA, EU, HACCP).</p>
                     <div class="features-list">
                         <div class="feature-item">
@@ -504,6 +514,134 @@
         </div>
     </section>
 
+    <!-- Trusted Clients Testimonials Section -->
+    <section class="testimonials-section" id="clients">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge badge-accent">Our trusted <span class="badge-orange">Clients</span></span>
+                <h2 class="section-title">Partnering with Global Spice Leaders</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">We drive value and compliance for international food brands, spice blenders, and industrial oil extractors worldwide.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- Card 1 -->
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="client-logo">
+                            <span class="logo-symbol">✦</span>
+                            <span class="logo-brand-name">AmeriSpice Corp</span>
+                        </div>
+                        <div class="client-rating">
+                            <span class="rating-num">4.9</span>
+                            <span class="rating-star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"The batch consistency of the S17 Teja Stemless chillies from BRT Agro is unmatched. Our grinding lines run without any interruption, and the pungency levels are exactly as specified."</p>
+                    <div class="client-info">
+                        <strong class="client-name">John Sterling</strong>
+                        <span class="client-role">Procurement Director</span>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="client-logo">
+                            <span class="logo-symbol">❈</span>
+                            <span class="logo-brand-name">EuroFoods Group</span>
+                        </div>
+                        <div class="client-rating">
+                            <span class="rating-num">4.8</span>
+                            <span class="rating-star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Fumigation and pesticide residue compliance are critical for EU imports. BRT Agro's sorting facility provided complete lab reports, making customs clearance swift and hassle-free."</p>
+                    <div class="client-info">
+                        <strong class="client-name">Elena Rostova</strong>
+                        <span class="client-role">Quality Assurance Head</span>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="client-logo">
+                            <span class="logo-symbol">❇</span>
+                            <span class="logo-brand-name">Gulf Spice Blenders</span>
+                        </div>
+                        <div class="client-rating">
+                            <span class="rating-num">4.9</span>
+                            <span class="rating-star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"We have been sourcing Stemcut and Fatki grades for three years now. Their humidity-controlled warehousing ensures the chillies arrive in the Middle East with vibrant color and zero mold."</p>
+                    <div class="client-info">
+                        <strong class="client-name">Aisha Al-Sayed</strong>
+                        <span class="client-role">Supply Chain Lead</span>
+                    </div>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="client-logo">
+                            <span class="logo-symbol">❖</span>
+                            <span class="logo-brand-name">EastAsia Oleoresins</span>
+                        </div>
+                        <div class="client-rating">
+                            <span class="rating-num">4.7</span>
+                            <span class="rating-star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"For oil extraction, we require consistent capsicum levels. BRT Agro's Fatki grade provides the perfect color values and cost balance. Highly recommended for industrial extractors."</p>
+                    <div class="client-info">
+                        <strong class="client-name">Lee Min-ho</strong>
+                        <span class="client-role">Production Manager</span>
+                    </div>
+                </div>
+                
+                <!-- Card 5 -->
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="client-logo">
+                            <span class="logo-symbol">❂</span>
+                            <span class="logo-brand-name">IndoGrind Spices</span>
+                        </div>
+                        <div class="client-rating">
+                            <span class="rating-num">4.9</span>
+                            <span class="rating-star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"The raw farmer packing bags had exactly the natural moisture levels promised. Excellent direct-from-field quality with minimal foreign matter. Outstanding supplier relationship."</p>
+                    <div class="client-info">
+                        <strong class="client-name">Rajesh Kumar</strong>
+                        <span class="client-role">Operations Director</span>
+                    </div>
+                </div>
+                
+                <!-- Card 6 -->
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="client-logo">
+                            <span class="logo-symbol">❄</span>
+                            <span class="logo-brand-name">LatAm Condiments</span>
+                        </div>
+                        <div class="client-rating">
+                            <span class="rating-num">4.8</span>
+                            <span class="rating-star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Fast shipment and exceptional response times from their export desk. They arranged custom vacuum packing for our premium retail packaging lines. Outstanding service!"</p>
+                    <div class="client-info">
+                        <strong class="client-name">Carlos Mendez</strong>
+                        <span class="client-role">Global Sourcing Manager</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact & Inquiry Form Section -->
     <section class="contact-section" id="contact">
         <div class="container">
@@ -519,7 +657,7 @@
                                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
                             </svg>
                             <div>
-                                <span>Call / WhatsApp</span>
+                                <span>Call / WhatsApp / Botim</span>
                                 <strong><a href="tel:+919000430850" style="color: inherit; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='var(--accent-red)'" onmouseout="this.style.color='inherit'">+91 90004 30850</a></strong>
                             </div>
                         </div>
@@ -629,8 +767,8 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <div class="logo logo-container">
-                        <img src="assets/logo.png" alt="BRT Agri Tech Logo" class="footer-logo-img">
-                        <span>BRT Agri Tech</span>
+                        <img src="assets/logo.png" alt="BRT Agro Logo" class="footer-logo-img">
+                        <span>BRT Agro</span>
                     </div>
                     <p class="footer-desc">Premium grade dry red chilli sourcing and global export operations. Delivering clean, reliable, heat-verified spices from farm to global destinations.</p>
                 </div>
@@ -668,7 +806,7 @@
                     <span class="counter-label">Global Visitors:</span>
                     <span class="counter-value" id="visitor-count">18,450</span>
                 </div>
-                <p>&copy; 2026 BRT Agri Tech. All Rights Reserved. Sourced & processed under strict Spices Board regulations.</p>
+                <p>&copy; 2026 BRT Agro. All Rights Reserved. Sourced & processed under strict Spices Board regulations.</p>
                 <div class="social-icons">
                     <a href="#" aria-label="LinkedIn">
                         <svg class="social-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
@@ -681,124 +819,22 @@
         </div>
     </footer>
 
-    <!-- Interactive Mascot Tour (Floating Character Only) -->
-    <div class="mascot-tour-widget" id="mascot-widget">
-        <div class="mascot-wrapper">
-            <!-- Inline SVG Chilli Mascot (3D Shaded, Waving pose, exact match to user screenshot) -->
-            <svg id="mascot-svg" class="mascot-avatar animate-float" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="filter: drop-shadow(0 12px 16px rgba(0,0,0,0.6)); width: 100%; height: 100%;">
-                <defs>
-                    <!-- 3D Spherical/Radial Shading for Pixar Chilli Style -->
-                    <radialGradient id="chilli-3d-grad" cx="40%" cy="32%" r="65%" fx="35%" fy="28%">
-                        <stop offset="0%" stop-color="#ff7373" />
-                        <stop offset="25%" stop-color="#ff1a1a" />
-                        <stop offset="65%" stop-color="#cc0000" />
-                        <stop offset="90%" stop-color="#7a0000" />
-                        <stop offset="100%" stop-color="#470000" />
-                    </radialGradient>
-                    <linearGradient id="stem-3d-grad" x1="0%" y1="0%" x2="50%" y2="100%">
-                        <stop offset="0%" stop-color="#a3f52a" />
-                        <stop offset="50%" stop-color="#6bb80d" />
-                        <stop offset="100%" stop-color="#325e02" />
-                    </linearGradient>
-                </defs>
-                
-                <!-- Legs (Outstretched standing pose) -->
-                <path d="M 86,160 L 86,186" fill="none" stroke="#b30000" stroke-width="5" stroke-linecap="round" />
-                <ellipse cx="82" cy="187" rx="7.5" ry="3.5" fill="#e60000" stroke="#4a0000" stroke-width="1.2" />
-                <path d="M 112,158 L 112,186" fill="none" stroke="#b30000" stroke-width="5" stroke-linecap="round" />
-                <ellipse cx="116" cy="187" rx="7.5" ry="3.5" fill="#e60000" stroke="#4a0000" stroke-width="1.2" />
-
-                <!-- Left Arm & Hand ( welcoming palms open pose) -->
-                <path id="left-arm" d="M 78,105 C 54,107 42,95 36,83" fill="none" stroke="#cc0000" stroke-width="5" stroke-linecap="round" />
-                <!-- Waving hand fingers -->
-                <path d="M 36,83 Q 32,84 31,80 M 36,83 Q 30,80 32,77 M 36,83 Q 31,76 34,74 M 36,83 Q 35,72 38,72" stroke="#cc0000" stroke-width="2" stroke-linecap="round" fill="none" />
-                <circle cx="36" cy="83" r="3.5" fill="#cc0000" />
-
-                <!-- Right Arm & Hand (welcoming palms open pose) -->
-                <path id="right-arm" d="M 120,105 C 144,107 156,95 162,83" fill="none" stroke="#cc0000" stroke-width="5" stroke-linecap="round" />
-                <!-- Waving hand fingers -->
-                <path d="M 162,83 Q 166,84 167,80 M 162,83 Q 168,80 166,77 M 162,83 Q 167,76 164,74 M 162,83 Q 163,72 160,72" stroke="#cc0000" stroke-width="2" stroke-linecap="round" fill="none" />
-                <circle cx="162" cy="83" r="3.5" fill="#cc0000" />
-
-                <!-- Body (Pixar Style 3D Chilli Pod) -->
-                <path d="M98,34 C78,34 74,55 76,82 C78,110 86,140 102,160 C108,168 114,171 116,168 C120,150 128,125 130,95 C132,70 120,44 105,35 Z" fill="url(#chilli-3d-grad)" stroke="#4d0000" stroke-width="1" />
-
-                <!-- 3D Highlight Reflections (Glossy Chilli Skin) -->
-                <!-- Main window reflection highlight -->
-                <path d="M 83,48 C 80,68 82,98 90,120 C 87,98 85,68 84,48 Z" fill="#ffffff" opacity="0.32" filter="blur(1px)" />
-                <ellipse cx="94" cy="42" rx="4" ry="2" fill="#ffffff" opacity="0.4" transform="rotate(-15, 94, 42)" />
-                <path d="M 104,155 C 108,162 112,164 114,158 C 111,158 107,154 104,155 Z" fill="#ffb3b3" opacity="0.25" />
-
-                <!-- Green Cap & Stem (Hugging the head) -->
-                <path d="M 84,36 C 79,27 92,20 102,23 C 108,25 113,29 116,35 C 104,36 94,37 84,36 Z" fill="url(#stem-3d-grad)" stroke="#1a3301" stroke-width="0.8" />
-                <path d="M 99,24 Q 106,9 122,5" fill="none" stroke="url(#stem-3d-grad)" stroke-width="4.5" stroke-linecap="round" />
-
-                <!-- Eyebrows (Thick, black, highly expressive) -->
-                <g id="mascot-brows">
-                    <path id="brow-l" d="M 72,55 C 80,50 91,54 93,59" fill="none" stroke="#1a0000" stroke-width="4.2" stroke-linecap="round" style="transform-origin: 83px 55px; transition: transform 0.2s;" />
-                    <path id="brow-r" d="M 107,59 C 109,54 120,50 128,55" fill="none" stroke="#1a0000" stroke-width="4.2" stroke-linecap="round" style="transform-origin: 117px 55px; transition: transform 0.2s;" />
-                </g>
-
-                <!-- Eyes (Big, round, touching, with large white catchlights) -->
-                <g id="mascot-eyes" style="transform-origin: 100px 74px; transition: transform 0.1s ease;">
-                    <!-- Left Eye -->
-                    <circle id="eye-l" cx="87" cy="74" r="14.2" fill="#ffffff" stroke="#260000" stroke-width="2" style="transform-origin: 87px 74px; transition: transform 0.15s ease;" />
-                    <circle id="pupil-l" cx="89" cy="74" r="7.8" fill="#140202" />
-                    <!-- Eye White Catchlight Reflections -->
-                    <circle cx="87.2" cy="70.5" r="2.8" fill="#ffffff" />
-                    <circle cx="91.2" cy="76.5" r="1.2" fill="#ffffff" />
-
-                    <!-- Right Eye -->
-                    <circle id="eye-r" cx="113" cy="74" r="14.2" fill="#ffffff" stroke="#260000" stroke-width="2" style="transform-origin: 113px 74px; transition: transform 0.15s ease;" />
-                    <circle id="pupil-r" cx="111" cy="74" r="7.8" fill="#140202" />
-                    <!-- Eye White Catchlight Reflections -->
-                    <circle cx="109.2" cy="70.5" r="2.8" fill="#ffffff" />
-                    <circle cx="113.2" cy="76.5" r="1.2" fill="#ffffff" />
-                </g>
-
-                <!-- Mouths (High-fidelity Lip Sync Groups with flat teeth & pink tongue) -->
-                <g id="mascot-mouths">
-                    <!-- 1. Idle Mouth (Classic wide smile showing upper teeth line and tongue at bottom) -->
-                    <g id="mouth-idle">
-                        <path d="M 82,94 C 82,94 98,90 114,94 C 114,114 82,114 82,94 Z" fill="#5c0000" stroke="#260000" stroke-width="2.5" stroke-linecap="round" />
-                        <!-- White upper teeth band -->
-                        <path d="M 83,94 C 83,94 98,91 113,94 L 112,99 C 112,99 98,95 84,99 Z" fill="#ffffff" />
-                        <!-- Pink bottom tongue -->
-                        <path d="M 88,105 C 91,101 105,101 108,105 C 103,110 93,110 88,105 Z" fill="#ff4d4d" />
-                    </g>
-
-                    <!-- 2. Talk Wide Mouth -->
-                    <g id="mouth-talk-1" style="display: none;">
-                        <path d="M 81,94 C 81,94 98,89 115,94 C 115,123 81,123 81,94 Z" fill="#5c0000" stroke="#260000" stroke-width="2.5" stroke-linecap="round" />
-                        <path d="M 82,94 C 82,94 98,90 114,94 L 113,100 C 113,100 98,95 83,100 Z" fill="#ffffff" />
-                        <path d="M 87,110 C 91,104 105,104 109,110 C 103,117 93,117 87,110 Z" fill="#ff4d4d" />
-                    </g>
-
-                    <!-- 3. Talk Mid Mouth -->
-                    <g id="mouth-talk-2" style="display: none;">
-                        <path d="M 84,94 C 84,95 98,91 112,94 C 112,109 84,109 84,94 Z" fill="#5c0000" stroke="#260000" stroke-width="2" stroke-linecap="round" />
-                        <path d="M 85,94 C 85,95 98,92 111,94 L 110,97 C 110,97 98,95 86,97 Z" fill="#ffffff" />
-                        <path d="M 89,103 C 92,100 104,100 107,103 Q 98,107 89,103 Z" fill="#ff4d4d" opacity="0.8" />
-                    </g>
-
-                    <!-- 4. Surprise / O Mouth -->
-                    <g id="mouth-o" style="display: none;">
-                        <ellipse cx="98" cy="103" rx="10" ry="13" fill="#470000" stroke="#260000" stroke-width="2.5" />
-                        <ellipse cx="98" cy="110" rx="7" ry="4" fill="#ff4d4d" />
-                    </g>
-
-                    <!-- 5. Smile Open Mouth -->
-                    <g id="mouth-smile-open" style="display: none;">
-                        <path d="M 82,94 C 82,94 98,89 114,94 C 114,118 82,118 82,94 Z" fill="#7a0000" stroke="#260000" stroke-width="2.5" stroke-linecap="round" />
-                        <path d="M 83,94 C 83,94 98,90 113,94 L 112,100 C 112,100 98,95 84,100 Z" fill="#ffffff" />
-                        <path d="M 87,107 Q 98,102 109,107 Q 98,115 87,107 Z" fill="#ff4d4d" />
-                    </g>
-                </g>
-            </svg>
-        </div>
-    </div>
-
-    <!-- App Script -->
+    <!-- Main Script -->
     <script src="script.js"></script>
+
+    <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6a79e6d9f83c901d48fabc09/1jvm2rhcu';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
 </body>
 </html>
