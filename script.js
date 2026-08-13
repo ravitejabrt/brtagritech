@@ -192,6 +192,10 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Contact Section
         "Export Desk": { hi: "निर्यात डेस्क", ta: "ஏற்றுமதி பிரிவு", ar: "مكتب التصدير", zh: "出口处" },
+        "Call / Botim": { hi: "कॉल / बोटिम", ta: "அழைப்பு / போடிம்", ar: "اتصال / بوتيم", zh: "电话 / Botim" },
+        "WhatsApp": { hi: "व्हाट्सएप", ta: "வாட்ஸ்அப்", ar: "واتساب", zh: "WhatsApp" },
+        "Call Exporter": { hi: "निर्यातक को कॉल करें", ta: "ஏற்றுமதியாளரை அழைக்கவும்", ar: "اتصل بالمصدر", zh: "致电出口商" },
+        "WhatsApp Exporter": { hi: "व्हाट्सएप निर्यातक", ta: "வாட்ஸ்அப் ஏற்றுமதியாளர்", ar: "واتساب المصدر", zh: "WhatsApp 出口商" },
         "Request a Quote / Sample": { hi: "कोटेशन / नमूने का अनुरोध करें", ta: "விலைப்புள்ளி / மாதிரி கோருக", ar: "طلب عرض سعر / عينة", zh: "请求报价 / 样品" },
         "Need premium dry red chillies for your processing plant or trading house? Fill out our export desk form, and a dedicated spice specialist will reach out within 12 hours with FOB/CIF quotes.": {
             hi: "अपने प्रसंस्करण संयंत्र या ट्रेडिंग हाउस के लिए प्रीमियम सूखी लाल मिर्च की आवश्यकता है? हमारे निर्यात डेस्क फॉर्म को भरें, और एक समर्पित मसाला विशेषज्ञ एफओबी/सीआईएफ उद्धरणों के साथ 12 घंटे के भीतर संपर्क करेगा।",
