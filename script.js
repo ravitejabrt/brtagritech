@@ -570,8 +570,8 @@ document.addEventListener('DOMContentLoaded', () => {
             submitBtn.classList.add('loading');
             submitBtn.disabled = true;
 
-            // Submit details to brtagritech@gmail.com using FormSubmit free service
-            fetch("https://formsubmit.co/ajax/brtagritech@gmail.com", {
+            // Submit details to brt@brtagro.com using FormSubmit free service
+            fetch("https://formsubmit.co/ajax/brt@brtagro.com", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
