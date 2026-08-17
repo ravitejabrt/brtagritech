@@ -679,5 +679,6 @@ document.addEventListener('DOMContentLoaded', () => {
             homeLink.classList.add('active');
         }
     }
+
 });
 

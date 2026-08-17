@@ -1734,3 +1734,97 @@ input, textarea, select, button {
         gap: 1.5rem;
     }
 }
+
+/* --- Floating WhatsApp Widget --- */
+.whatsapp-float-widget {
+    position: fixed;
+    bottom: 25px;
+    right: 176px;
+    z-index: 99999;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #25D366;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.whatsapp-float-widget:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 12px 28px rgba(37, 211, 102, 0.5);
+    background-color: #20ba5a;
+}
+
+.whatsapp-float-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.whatsapp-float-icon-img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    animation: whatsappPulse 2s infinite ease-in-out;
+}
+
+/* Waving/Pulsing Tooltip Bubble above the widget */
+.whatsapp-float-tooltip {
+    position: absolute;
+    bottom: calc(100% + 12px);
+    right: 15px;
+    background-color: #ffffff;
+    color: #1c1c1c;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    white-space: nowrap;
+    pointer-events: none;
+    transform: translateY(5px);
+    opacity: 0;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.whatsapp-float-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    right: 20px;
+    border-width: 6px;
+    border-style: solid;
+    border-color: #ffffff transparent transparent transparent;
+}
+
+/* Show tooltip on hover */
+.whatsapp-float-widget:hover .whatsapp-float-tooltip {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes whatsappPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+/* Responsive adjustment for mobile screen */
+@media (max-width: 480px) {
+    .whatsapp-float-widget {
+        bottom: 85px; /* Stack vertically on small mobile to avoid overlap */
+        right: 20px;
+    }
+    .whatsapp-float-tooltip {
+        display: none; /* Hide tooltip on small mobile */
+    }
+}
